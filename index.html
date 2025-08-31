@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body
+    class="bg-[#f4f5f7] h-[100vh] flex flex-col justify-center items-center"
+  >
+    <div class="w-[402px] h-[160px]">
+      <div
+        class="h-[133px] w-[402px] bg-[url(./images/bg.png)] bg-cover flex justify-center items-center"
+      >
+        <img src="./images/Group.png" alt="" />
+      </div>
+    </div>
+
+    <form action="" class="p-8 w-[402px] bg-white rounded-2xl" id="login-form">
+      <div>
+        <label for="phone" class="font-bold text-[16px]">Phone Number</label
+        ><br />
+        <input
+          id="phone-no"
+          type="text"
+          placeholder="Enter Your number"
+          class="input bg-[#f4f5f7] my-[16px] rounded-[32px] w-[100%]"
+        />
+      </div>
+
+      <div>
+        <label for="Pin" class="font-bold text-[16px]">4 Digit Pin</label><br />
+        <input
+          id="pin-no"
+          type="password"
+          name="pin"
+          placeholder="Enter 4 Digit Pin"
+          class="input bg-[#f4f5f7] mt-[12px] rounded-[32px] w-[100%]"
+        />
+      </div>
+      <button
+        id="login-btn"
+        class="btn bg-[#0874F2] rounded-[32px] w-[100%] my-[16px] text-white"
+      >
+        Login
+      </button>
+    </form>
+    <script src="./Script/script.js"></script>
+  </body>
+</html>
